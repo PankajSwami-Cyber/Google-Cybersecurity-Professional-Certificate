@@ -59,7 +59,7 @@ This is a learning exercise, not a production security control. It uses fictiona
 
 ## Credits and academic integrity
 
-This repository contains a personal implementation and summary created while practicing a guided Python conditional-statements lab. Add the course/provider name and your own completion date if appropriate. Do not upload course-provided instructions, screenshots, proprietary datasets, or platform materials unless their license or the provider's rules allow redistribution. Review your course's sharing policy before making coursework public.
+This repository contains a personal implementation and summary created while practicing a guided Python conditional-statements lab.
 
 ## Suggested next improvements
 
