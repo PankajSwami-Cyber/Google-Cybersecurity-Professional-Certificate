@@ -42,4 +42,4 @@ After completing the notebook, a learner should be able to explain how Markdown 
 
 ## Scope and safety
 
-This is a basic programming exercise only. It does not scan networks, test systems, collect credentials, or analyze real security events. Do not add passwords, API keys, private information, or course-proprietary content to a public repository.
+This is a basic programming exercise only. It does not scan networks, test systems, collect credentials, or analyze real security events.
