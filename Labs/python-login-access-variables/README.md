@@ -61,4 +61,4 @@ Python variables make it easier to organize information used in security-related
 
 ## Attribution and sharing note
 
-This is a personal learning/portfolio adaptation of a beginner lab scenario. Add the name of the course or learning provider if required by its sharing rules. Do not upload proprietary course instructions, answer keys, or screenshots unless the provider permits redistribution.
+This is a personal learning/portfolio adaptation of a beginner lab scenario.
