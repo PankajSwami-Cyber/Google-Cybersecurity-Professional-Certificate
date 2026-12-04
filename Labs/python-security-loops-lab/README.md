@@ -66,12 +66,4 @@ In Task 6, the first attempted address (`192.168.142.245`) is not in the sample 
 
 ## Security and attribution note
 
-This is an educational, local-only exercise using sample private-network IP addresses. It does not connect to a network, authenticate users, or perform live security monitoring. Before publishing, make sure your repository contains only your own work and permitted course materials. Do not upload credentials, API keys, private logs, personal information, or proprietary lab instructions. If this exercise was completed as part of a course, credit the course/provider accurately and follow its sharing rules.
-
-## Suggested GitHub repository description
-
-`Python practice lab on for/while loops, allow-list IP checks, break statements, and employee ID generation in a cybersecurity scenario.`
-
-## Suggested topics
-
-`python` `cybersecurity` `loops` `for-loop` `while-loop` `security-automation` `beginner-project`
+This is an educational, local-only exercise using sample private-network IP addresses. It does not connect to a network, authenticate users, or perform live security monitoring.
